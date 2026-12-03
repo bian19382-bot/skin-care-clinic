@@ -1,0 +1,92 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+
+  --color-clinic-ivory: #FFFFFF;
+  --color-clinic-white: #FFFFFF;
+  --color-clinic-sage: #15803D;
+  --color-clinic-sage-hover: #14532D;
+  --color-clinic-sage-soft: #ECFDF5;
+  --color-clinic-champagne: #C81E1E;
+  --color-clinic-gold: #C81E1E;
+  --color-clinic-ink: #111827;
+  --color-clinic-muted: #4B5563;
+  --color-clinic-border: #DCE5DF;
+  --color-clinic-warm: #F7FAF8;
+  --color-clinic-blush: #FEF2F2;
+  --color-clinic-success: #15803D;
+  --color-clinic-warning: #B45309;
+  --color-clinic-danger: #C81E1E;
+  --color-clinic-info: #0F766E;
+
+  --color-admin-bg: #F6FAF7;
+  --color-admin-surface: #FFFFFF;
+  --color-admin-sidebar: #0F3D24;
+  --color-admin-ink: #111827;
+  --color-admin-muted: #4B5563;
+  --color-admin-border: #DCE5DF;
+  --color-admin-primary: #15803D;
+  --color-admin-hover: #ECFDF5;
+
+  --color-admin-dark-bg: #0B120E;
+  --color-admin-dark-surface: #131F18;
+  --color-admin-dark-sidebar: #080E0B;
+  --color-admin-dark-ink: #F1F5F2;
+  --color-admin-dark-muted: #9FB3A6;
+  --color-admin-dark-border: #24362B;
+  --color-admin-dark-primary: #4ADE80;
+
+  --shadow-clinic-soft: 0 8px 28px rgba(17, 24, 39, 0.05);
+  --shadow-clinic-card: 0 16px 48px rgba(17, 24, 39, 0.08);
+  --shadow-clinic-floating: 0 20px 60px rgba(17, 24, 39, 0.14);
+}
+
+:root {
+  --clinic-font-display: "Cormorant Garamond", Georgia, serif;
+  --clinic-font-sans: "Plus Jakarta Sans", "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+  --clinic-ivory: #FFFFFF;
+  --clinic-sage: #15803D;
+  --clinic-champagne: #C81E1E;
+  --clinic-ink: #111827;
+  --clinic-muted: #4B5563;
+  --clinic-border: #DCE5DF;
+  --clinic-radius-card: 24px;
+}
+
+@layer base {
+  html {
+    font-family: var(--clinic-font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--clinic-ivory);
+    color: var(--clinic-ink);
+  }
+
+  html[dir="rtl"] body {
+    font-family: "Noto Sans Arabic", var(--clinic-font-sans);
+  }
+
+  .font-display {
+    font-family: var(--clinic-font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid #15803D;
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.1ms !important;
+    scroll-behavior: auto !important;
+  }
+}

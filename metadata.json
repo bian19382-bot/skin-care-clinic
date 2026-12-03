@@ -1,0 +1,8 @@
+{
+  "name": "Remix Dr. Kaynat Skin \u0026 Laser Clinic",
+  "description": "Luxury Clinical Minimalist dermatology, skin, laser, hair, and aesthetic care website and clinic administration platform for Dr. Kaynat Skin \u0026 Laser Clinic in Sadiqabad, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
